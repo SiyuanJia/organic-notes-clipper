@@ -1,0 +1,58 @@
+{
+  "baseToken": "app_xxx",
+  "tableId": "tbl_xxx",
+  "as": "user",
+  "fieldMap": {
+    "title": "标题",
+    "originalUrl": "原文链接",
+    "sourcePlatform": "来源平台",
+    "articleCategories": "文章分类",
+    "fullSummary": "全文摘要",
+    "deepInsights": "深度洞察",
+    "crawledAt": "抓取时间",
+    "articleDate": "文章日期",
+    "coverUrl": "封面图",
+    "notesMarkdown": "摘录笔记(md版)",
+    "originalAttachment": "原文附件",
+    "notesText": "Highlight笔记",
+    "localArticleId": "本地文章 ID",
+    "syncedAt": "同步时间"
+  },
+  "articleCategoryOptions": [
+    "AI 技术",
+    "Agent",
+    "工程实践",
+    "产品设计",
+    "工具效率",
+    "商业观察",
+    "行业动态",
+    "博客长文",
+    "观点思考",
+    "其他"
+  ],
+  "sourcePlatformOptions": [
+    "微信公众号",
+    "知乎",
+    "小红书",
+    "官网",
+    "个人博客",
+    "其他"
+  ],
+  "crawler": {
+    "enabled": true,
+    "provider": "302ai",
+    "endpoint": "https://api.302.ai/unifuncs/api/web-reader/read",
+    "apiKey": "your_302_ai_api_key",
+    "format": "md",
+    "timeoutMs": 120000
+  },
+  "aiExtraction": {
+    "enabled": true,
+    "provider": "302ai",
+    "endpoint": "https://api.302.ai/v1/chat/completions",
+    "apiKey": "your_302_ai_api_key",
+    "model": "gemini-3.1-pro-preview",
+    "temperature": 0.2,
+    "timeoutMs": 180000
+  }
+}

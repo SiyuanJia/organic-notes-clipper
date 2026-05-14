@@ -1,0 +1,6 @@
+lark.config.json
+node_modules/
+.DS_Store
+index.md
+.organic-notes-index.json
+.organic-notes-tmp/

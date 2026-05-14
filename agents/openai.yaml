@@ -1,0 +1,4 @@
+interface:
+  display_name: "Organic Notes Clipper"
+  short_description: "Local clipper synced to Feishu Base."
+  default_prompt: "Help me create and use an Organic Notes clipping library synced to Feishu Base."

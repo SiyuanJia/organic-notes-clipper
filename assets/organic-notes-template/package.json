@@ -1,0 +1,12 @@
+{
+  "name": "notes-lite-lark-sync",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Organic Notes with a local Lark Base sync bridge.",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
